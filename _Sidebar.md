@@ -1,3 +1,4 @@
+- [Home](Home)
 - [Quickstart](Quickstart)
 - [Configuration](Configuration)
   - [E-Mail](Email)
