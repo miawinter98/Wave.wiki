@@ -13,7 +13,7 @@
 
 Currently in Beta. All main features are there, but there might still be bugs.
 
-[Quickstart](Quickstart)
+[[Quickstart]]
 
 
 ## License and Attribution
