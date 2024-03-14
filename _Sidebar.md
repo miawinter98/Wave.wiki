@@ -2,6 +2,7 @@
 - [Configuration](Configuration)
   - [E-Mail](Email)
   - [Redis](Redis)
+  - [Customization](Customization)
 - [Reverse Proxy](Reverse%20Proxy)
 - Features
   - [RSS](RSS)
