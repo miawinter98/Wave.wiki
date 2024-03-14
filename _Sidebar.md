@@ -7,6 +7,7 @@
   - [[OpenID]]
   - [[Customization]]
   - [[Reverse Proxy]]
+  - [[API]]
 - Features
   - [[RSS]]
   - [[Email Newsletter]]
