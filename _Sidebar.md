@@ -1,12 +1,12 @@
-- [Home](Home)
-- [Quickstart](Quickstart)
-- [Configuration](Configuration)
-  - [E-Mail Sending](Email)
-  - [E-Mail Templates](Email%20Templates)
-  - [Redis](Redis)
-  - [OpenID / OAuth2](OpenID)
-  - [Customization](Customization)
-- [Reverse Proxy](Reverse%20Proxy)
+- [[Home]]
+- [[Quickstart]]
+- [[Configuration]]
+  - [[Email]]
+  - [[Email Templates]]
+  - [[Redis]]
+  - [[OpenID]]
+  - [[Customization]]
+  - [[Reverse Proxy]]
 - Features
-  - [RSS](RSS)
-  - [E-Mail Newsletter](Email%20Newsletter)
+  - [[RSS]]
+  - [[Email Newsletter]]
