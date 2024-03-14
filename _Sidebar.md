@@ -2,6 +2,7 @@
 - [Configuration](Configuration)
   - [E-Mail](Email)
   - [Redis](Redis)
+  - [OpenID / OAuth2](OpenID)
   - [Customization](Customization)
 - [Reverse Proxy](Reverse%20Proxy)
 - Features
