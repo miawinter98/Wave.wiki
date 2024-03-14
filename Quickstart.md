@@ -1,18 +1,3 @@
-<img src="https://github.com/miawinter98/Wave/blob/791a11d0533a68e519c9c1d5f7338ec24396aa5d/Wave/Assets/Wave%20Logo%20Transparent.png" alt="" width="300" />
-
-# Wave - The Collaborative Open-Source Blogging Engine
-## Stay afloat in a current of Information
-
-![Wave License](https://img.shields.io/github/license/miawinter98/Wave?color=green)
-![GitHub Forks](https://img.shields.io/github/forks/miawinter98/Wave?label=github%20forks&logo=github)
-![GitHub Stars](https://img.shields.io/github/stars/miawinter98/Wave?label=github%20stars&color=yellow&logo=github)
-
-![Docker Image Version](https://img.shields.io/docker/v/miawinter/wave?color=informational&logo=docker&label=latest)
-![Docker Pulls](https://img.shields.io/docker/pulls/miawinter/wave?color=informational&logo=docker)
-![Docker Stars](https://img.shields.io/docker/stars/miawinter/wave?color=yellow&logo=docker)
-
-Currently in Beta. All main features are there, but there might still be bugs.
-
 ## Quickstart
 
 This docker compose file will give you everything you need to run Wave. See the following
