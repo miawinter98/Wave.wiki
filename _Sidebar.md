@@ -1,3 +1,5 @@
 - [Quickstart](Quickstart)
 - [Configuration](Configuration)
-  - [E-Mail](E-Mail)
+  - [E-Mail](Email)
+  - [Redis](Redis)
+- [Reverse Proxy](Reverse%20Proxy)
