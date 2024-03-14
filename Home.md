@@ -14,3 +14,10 @@
 Currently in Beta. All main features are there, but there might still be bugs.
 
 [Quickstart](Quickstart)
+
+
+## License and Attribution
+
+Wave by [Mia Winter](https://miawinter.de/) is licensed under the [MIT License](https://en.wikipedia.org/wiki/MIT_License).  
+
+Copyright (c) 2024 Mia Rose Winter
