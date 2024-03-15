@@ -10,7 +10,7 @@ For extensive configuration you want to mount `/configuration` to a location on 
 Afterwards you can access Wave on `http://localhost` under the port you specified.
 
 To see how to create an admin account, read the following section. Afterwards for security
-you should [Configure an Email Server](#configuring-email).
+you should [Configure Email](/Email).
 
 ```
 version: '3.4'
