@@ -1,3 +1,6 @@
+⚠ This is subject to change ⚠
+(will probably use razor templates with mjml for everything in the future)
+
 ## E-Mail Templates
 
 Wave allows you to customize the E-Mails it sends using [MJML](https://mjml.io/) files.
