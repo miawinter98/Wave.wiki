@@ -11,3 +11,4 @@
 - Features
   - [[RSS]]
   - [[Email Newsletter]]
+  - [[Native Signup]]
