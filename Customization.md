@@ -11,6 +11,7 @@ Customization:
   AppUrl: https://example.com
   DefaultTheme: wave-dark
   DefaultLanguage: "en-GB"
+  DefaultNarrowReader: true
   LogoLink: https://miawinter.de/img/logo.png
   Footer: (c) 2024 [Mia Rose Winter](https://miawinter.de/)
 ```
