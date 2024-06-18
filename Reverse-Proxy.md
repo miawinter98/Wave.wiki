@@ -7,7 +7,7 @@ In the Caddyfile add:
 <your domain> {
   encode gzip zstd
 
-  @static path_regexp \.(js|css|svg|png|webp|jxl|jpg|jpeg|woff2)$
+  @static path_regexp \.(js|css|svg|png|webp|jxl|jpg|jpeg|woff|woff2)$
   header ?Cache-Control "max-age=600"
   header @static Cache-Control "max-age=3600"
   header -server
